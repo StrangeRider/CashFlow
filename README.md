@@ -1,5 +1,7 @@
 # CashFlow - Your Finance Buddy
 
+CashFlow is a modern, responsive, client-side personal finance and expense tracking web application. It helps users manage income, expenses, savings goals, and recurring transactions while providing clear financial insights through an interactive dashboard.
+
 A modern, responsive, client-side personal finance and expense tracking web application built with **HTML5**, **Vanilla CSS3**, **JavaScript (ES6)**, **Chart.js**, and **SheetJS**.
 
 ![CashFlow Screenshot](assets/home_page.png)
